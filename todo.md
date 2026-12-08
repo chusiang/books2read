@@ -6,10 +6,6 @@
 
 以下分別為 `閱讀順序.` `書名` / `進度`。
 
-1. [[輕小說] 關於我轉生變成史萊姆這檔事 (15) by 伏瀬](https://www.kobo.com/tw/zh/ebook/gQubhr9L-DGvA1nUGEi5bw) / 3%
-1. [[輕小說] 關於我轉生變成史萊姆這檔事 (16) by 伏瀬](https://www.kobo.com/tw/zh/ebook/Ar_v4t5TvTiUVCtipNm6Aw) / 1%
-1. [[輕小說] 關於我轉生變成史萊姆這檔事 (17) by 伏瀬](https://www.kobo.com/tw/zh/ebook/JvizI8ThGz6LhRiRmBSwkg) / 1%
-1. [[輕小說] 關於我轉生變成史萊姆這檔事 (18) by 伏瀬](https://www.kobo.com/tw/zh/ebook/rI-58HqecjqWqhef22oXpQ) / 1%
 1. [[輕小說] 關於我轉生變成史萊姆這檔事 (19) by 伏瀬](https://www.kobo.com/tw/zh/ebook/6t0BQjkeYzqLMT9tzmWOhw) / 1%
 1. [[輕小說] 關於我轉生變成史萊姆這檔事 (20) by 伏瀬](https://www.kobo.com/tw/zh/ebook/QkNR756h6DWfrlyURM7RJQ) / 1%
 1. [[輕小說] 關於我轉生變成史萊姆這檔事 (21) by 伏瀬](https://www.kobo.com/tw/zh/ebook/YYw69_xCtTamAB-FvwcNjA) / 1%
